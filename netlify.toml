@@ -1,0 +1,6 @@
+# Plain static site (HTML + Tailwind CDN), no framework or package manager.
+# The page file has no index.html name, so the build copies it to index.html
+# so the site root (/) serves the invitation. Nothing is installed or compiled.
+[build]
+  publish = "."
+  command = "cp 'undangan_tunangan_agra_milla (1).html' index.html"
